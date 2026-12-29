@@ -18,39 +18,39 @@
 - **订单全周期与库存闭环**：提交订单实时锁定库存，待支付订单支持模拟支付（累加销量）或取消订单（自动释放库存），已发货支持确认收货，已完成支持多图晒单评价
 - **活体包损与售后理赔**：买家可对已发货或已完成订单上传开箱凭证并申请活体包损、包装破损等退款（校验不超实付金额），在我的售后实时跟踪审核进度与处理意见
 - **个人中心与收藏管理**：支持维护昵称、手机、邮箱与本地头像上传，管理多套收货地址并一键设为默认，支持在我的收藏网格快速回访或取消收藏商品
-- **运营看板与商品分类管控**：管理员数据看板聚合待发货、待售后、订单总数、商品与买家数及最近 5 笔订单；支持商品档案上下架、首页推荐、主图图集及品种分类启停管理
+- **运营看板与商品分类管控**：管理员数据看板聚合待发货、待售后、订单总数、商品与买家数及最近 5 笔订单，内置 4 张 ECharts 实时可视化图表（销售趋势、订单状态占比、热销销量与库存对比、分类分布）；支持商品档案、分类、海报、百科列表缩略图预览与点击放大
 - **履约发货与社区运营管控**：支持待发货订单录入物流公司与运单号发货，审核活体售后凭证并执行同意模拟退款或拒绝，维护首页海报、养护百科、回复买家晒单及禁用/启用买家账号
 
 ## 技术架构
 
 - **后端**：Spring Boot 2.7.18 + MyBatis-Plus 3.5.3.1 + JJWT 0.9.1 + Hutool 5.8.22
-- **前端**：Vue 3.5 + Vue Router 4.6 + Element Plus 2.11 + Vite 6
+- **前端**：Vue 3.5 + Vue Router 4.6 + Element Plus 2.11 + ECharts + Vite 6
 - **数据库**：MySQL 8.0
 
 <!-- screenshots-start -->
 ## 系统截图
 
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E7%99%BB%E5%BD%95%E9%A1%B5%E9%9D%A2.png" alt="登录页面" width="600" />
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E7%99%BB%E5%BD%95%E9%A1%B5%E9%9D%A2.png?v=20261229" alt="登录页面" width="600" />
 
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E5%95%86%E5%9F%8E%E9%A6%96%E9%A1%B5.png" alt="商城首页" width="600" />
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E5%95%86%E5%9F%8E%E9%A6%96%E9%A1%B5.png?v=20261229" alt="商城首页" width="600" />
 
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E5%95%86%E5%93%81%E8%AF%A6%E6%83%85.png" alt="商品详情" width="600" />
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E5%95%86%E5%93%81%E8%AF%A6%E6%83%85.png?v=20261229" alt="商品详情" width="600" />
 
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E5%85%BB%E6%8A%A4%E7%99%BE%E7%A7%91.png" alt="养护百科" width="600" />
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E5%85%BB%E6%8A%A4%E7%99%BE%E7%A7%91.png?v=20261229" alt="养护百科" width="600" />
 
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E6%88%91%E7%9A%84%E8%AE%A2%E5%8D%95.png" alt="我的订单" width="600" />
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E6%88%91%E7%9A%84%E8%AE%A2%E5%8D%95.png?v=20261229" alt="我的订单" width="600" />
 
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E7%AE%A1%E7%90%86%E5%91%98%E6%95%B0%E6%8D%AE%E7%9C%8B%E6%9D%BF.png" alt="管理员数据看板" width="600" />
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E7%AE%A1%E7%90%86%E5%91%98%E6%95%B0%E6%8D%AE%E7%9C%8B%E6%9D%BF.png?v=20261229" alt="管理员数据看板" width="600" />
 
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E5%95%86%E5%93%81%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86.png" alt="商品档案管理" width="600" />
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E5%95%86%E5%93%81%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86.png?v=20261229" alt="商品档案管理" width="600" />
 
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E9%94%80%E5%94%AE%E8%AE%A2%E5%8D%95%E7%AE%A1%E7%90%86.png" alt="销售订单管理" width="600" />
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E9%94%80%E5%94%AE%E8%AE%A2%E5%8D%95%E7%AE%A1%E7%90%86.png?v=20261229" alt="销售订单管理" width="600" />
 
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E8%AE%BA%E6%96%87%E5%9B%BE1.png" alt="论文图1" width="600" />
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E8%AE%BA%E6%96%87%E5%9B%BE1.png?v=20261229" alt="论文图1" width="600" />
 
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E8%AE%BA%E6%96%87%E5%9B%BE2.png" alt="论文图2" width="600" />
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/%E8%AE%BA%E6%96%87%E5%9B%BE2.png?v=20261229" alt="论文图2" width="600" />
 
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/UML%E5%9B%BE%E5%88%97%E8%A1%A8.png" alt="UML图列表" width="600" />
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/ornamentalfish/UML%E5%9B%BE%E5%88%97%E8%A1%A8.png?v=20261229" alt="UML图列表" width="600" />
 
 <!-- screenshots-end -->
 
